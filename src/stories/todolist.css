@@ -87,5 +87,11 @@
     border-radius: 8px;
     padding: 48px 20px;
     text-align: center;
+
+    /* a11y issue */
+    &[role="alert"] {
+      color: rgb(255, 0, 0);
+      font-weight: 700;
+    }
   }
 }
