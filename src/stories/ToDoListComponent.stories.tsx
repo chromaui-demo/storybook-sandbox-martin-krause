@@ -10,7 +10,7 @@ const meta = preview.meta({
   tags: ["autodocs"],
   parameters: {
     layout: "fullscreen",
-    // a11y: { test: "todo" },
+    a11y: { test: "todo" },
   },
   argTypes: {
     loadState: {
