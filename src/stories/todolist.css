@@ -81,4 +81,11 @@
     outline: 2px solid #555ab9;
     outline-offset: 2px;
   }
+
+  & .message {
+    border: 1px dashed rgb(255, 0, 0);
+    border-radius: 8px;
+    padding: 48px 20px;
+    text-align: center;
+  }
 }
