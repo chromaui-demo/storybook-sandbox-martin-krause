@@ -22,10 +22,10 @@ const meta = preview.meta({
     todos: [
       {
         id: "1",
-        text: "Learn how to use MSW with Storybook",
+        text: "Learn how to use Storybook",
         completed: false,
       },
-      { id: "2", text: "Mock the network with MSW", completed: true },
+      { id: "2", text: "Build a storybook", completed: false },
     ],
   },
 });
