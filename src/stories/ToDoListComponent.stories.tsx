@@ -61,7 +61,7 @@ export const Ready = meta.story({
   },
   play: async ({ canvas }) => {
     await expect(
-      canvas.getByText("Learn how to use MSW with Storybook"),
+      canvas.getByText("Learn how to use Storybook"),
     ).toBeInTheDocument();
   },
 });
