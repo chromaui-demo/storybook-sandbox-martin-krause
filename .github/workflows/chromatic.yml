@@ -3,11 +3,6 @@ name: "Chromatic"
 on:
     push:
     workflow_dispatch:
-        inputs:
-            full-build:
-                description: "Snapshot every story (turn TurboSnap off)"
-                type: boolean
-                default: false
 
 jobs:
     chromatic:
@@ -30,4 +25,3 @@ jobs:
               with:
                   projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
                   exitZeroOnChanges: false
-                  onlyChanged: ${{ !inputs.full-build }}
