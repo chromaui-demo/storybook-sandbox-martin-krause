@@ -1,0 +1,34 @@
+TurboSnap dependency tree: .storybook/preview.tsx
+Sandbox feat/2-1 · Chromatic CLI 19.0.3 · from `chromatic trace` + storybook-static/index.json
+
+.storybook/preview.tsx  [changed]
+│   Storybook config file, so TurboSnap is off and this is a full build
+│   (preview wraps every story, so no import chain is needed)
+│
+├── src/stories/Button.stories.tsx
+│   ├── Primary
+│   ├── Secondary
+│   ├── Large
+│   └── Small
+├── src/stories/Header.stories.tsx
+│   ├── Logged In
+│   └── Logged Out
+├── src/stories/Page.stories.tsx
+│   ├── Logged Out
+│   └── Logged In
+├── src/stories/Todolist.stories.tsx
+│   ├── Empty
+│   ├── One Item
+│   ├── Many Items
+│   ├── Interactive Adding A Task
+│   └── Interactive Completing A Task
+├── src/stories/ToDoListComponent.stories.tsx
+│   ├── Loading
+│   ├── Error
+│   └── Ready
+└── src/stories/ToDoPage.stories.tsx
+    ├── Ready
+    └── Error
+
+→ 6 story files · 18 of 18 stories recaptured · 0 kept from baseline
+ 

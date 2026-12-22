@@ -1,0 +1,24 @@
+TurboSnap dependency tree: src/stories/todolist.css
+Sandbox feat/2-1 · Chromatic CLI 19.0.3 · from `chromatic trace --mode expanded` + storybook-static/index.json
+
+src/stories/todolist.css  [changed]
+│
+├── src/stories/Todolist.tsx
+│   └── src/stories/Todolist.stories.tsx
+│       ├── Empty
+│       ├── One Item
+│       ├── Many Items
+│       ├── Interactive Adding A Task
+│       └── Interactive Completing A Task
+│
+└── src/stories/ToDoPage.tsx
+    ├── src/stories/ToDoListComponent.stories.tsx
+    │   ├── Loading
+    │   ├── Error
+    │   └── Ready
+    └── src/stories/ToDoPage.stories.tsx
+        ├── Ready
+        └── Error
+
+→ 3 story files · 10 of 18 stories recaptured
+  Kept from baseline (8): Button (4), Header (2), Page (2)

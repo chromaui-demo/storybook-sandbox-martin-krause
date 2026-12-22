@@ -1,0 +1,36 @@
+$ npm run chromatic 
+
+> storybook-sandbox@0.0.0 chromatic
+> dotenv -- chromatic
+
+┌  Chromatic CLI v19.0.3
+│
+│  https://www.chromatic.com/docs/cli
+│
+◆  Authenticated with Chromatic
+│  Using project token '****************c728'
+│
+◆  Retrieved git information
+│  Commit '42ac130' on branch 'feat/2-1'; found 1 parent build and 5 changed files
+│
+◆  Collected Storybook metadata
+│  Build metadata gathered
+│
+◆  Initialized build
+│  Build 2 initialized
+│
+◆  Storybook built in 3 seconds
+│  View build log at
+│  /Users/mk/Chromatic/technical-onboarding/storybook-sandbox/build-storybook.log
+│
+◆  Preparation complete
+│  Storybook files validated and prepared for upload
+│
+◆  Publish skipped
+
+✔ TurboSnap enabled
+Bypassed 18 snapshots because no frontend files were changed.
+
+✔ This build was skipped and will not be displayed in Chromatic.
+The accepted status will be carried over from the most recent ancestor build.
+ℹ View ancestor build details at https://www.chromatic.com/build?appId=6b293a9623db30b0700f10ac&number=1

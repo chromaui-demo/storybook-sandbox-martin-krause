@@ -1,0 +1,27 @@
+$ npx chromatic init --dry-run   
+┌  Chromatic CLI v19.0.3
+│
+│  init · setting up Chromatic (dry run: nothing will be written)
+│
+●  Found the repository root · Storybook 11.0 (react-vite)
+│
+●  Package manager: npm · chromatic 19.0.3 · Node 24.15.0
+│
+●  Using CHROMATIC_PROJECT_TOKEN (ends in …c728).
+│
+◇  Token works
+│
+◆  chromatic.config.json already has what Chromatic needs
+│
+◆  package.json already has chromatic and a script that runs it ("chromatic")
+│
+●  Skipped installing. Run npm install later.
+│
+●  Skipped the setup check in a dry run. Run npx chromatic doctor afterwards.
+│
+└  Dry run finished. Nothing was written.
+
+Run npm run chromatic to create your first baselines.
+Then run it in CI on every push, with the token as CHROMATIC_PROJECT_TOKEN: https://www.chromatic.com/docs/ci
+Using an AI agent? Give it Chromatic's skills: https://www.chromatic.com/docs/skills/
+
