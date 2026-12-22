@@ -65,7 +65,7 @@ export const ToDoList = ({
   return (
     <section className="storybook-page">
       <div className="storybook-todolist">
-        <form className="add-form" onSubmit={submit} aria-hidden="true">
+        <form className="add-form" onSubmit={submit}>
           <label htmlFor={inputId}>New task</label>
           <input
             id={inputId}
