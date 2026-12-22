@@ -1,0 +1,57 @@
+$ npx chromatic trace src/stories/todolist.css --mode expanded
+The root directory of your project: /Users/mk/Chromatic/technical-onboarding/storybook-sandbox
+
+The base directory (The relative path from the root to the storybook config root): .
+
+The storybook directory (The directory can either be at the root or in a sub-directory): .storybook
+
+If you are having trouble with tracing, please check the following:
+
+  1. Make sure you have the correct root path, base path, and storybook path.
+
+  2. Make sure you have the correct storybook config file.
+
+  3. Make sure you have the correct storybook config file path.
+You can either set the flags storybook-base-dir or storybook-config-dir to help TurboSnap find the correct storybook config file.
+
+ℹ Traced 1 changed file to 3 potentially affected story files:
+
+File Path: src/stories/ToDoListComponent.stories.tsx
+
+Base Directory: .
+
+File Path: src/stories/ToDoPage.tsx
+
+Base Directory: .
+
+— src/stories/todolist.css [changed]
+  ∟ src/stories/ToDoPage.tsx
+    ∟ src/stories/ToDoListComponent.stories.tsx
+      ∟ [story index]
+
+File Path: src/stories/ToDoPage.stories.tsx
+
+Base Directory: .
+
+File Path: src/stories/ToDoPage.tsx
+
+Base Directory: .
+
+— src/stories/todolist.css [changed]
+  ∟ src/stories/ToDoPage.tsx
+    ∟ src/stories/ToDoPage.stories.tsx
+      ∟ [story index]
+
+File Path: src/stories/Todolist.stories.tsx
+
+Base Directory: .
+
+File Path: src/stories/Todolist.tsx
+
+Base Directory: .
+
+— src/stories/todolist.css [changed]
+  ∟ src/stories/Todolist.tsx
+    ∟ src/stories/Todolist.stories.tsx
+      ∟ [story index]
+

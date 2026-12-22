@@ -1,0 +1,27 @@
+$ npx chromatic trace .storybook/preview.tsx --mode expanded
+The root directory of your project: /Users/mk/Chromatic/technical-onboarding/storybook-sandbox
+
+The base directory (The relative path from the root to the storybook config root): .
+
+The storybook directory (The directory can either be at the root or in a sub-directory): .storybook
+
+Changed Storybook Files
+  - .storybook/preview.tsx
+
+If you are having trouble with tracing, please check the following:
+
+  1. Make sure you have the correct root path, base path, and storybook path.
+
+  2. Make sure you have the correct storybook config file.
+
+  3. Make sure you have the correct storybook config file path.
+You can either set the flags storybook-base-dir or storybook-config-dir to help TurboSnap find the correct storybook config file.
+
+ℹ Traced 1 changed file to 0 potentially affected story files:
+
+
+
+⚠ TurboSnap disabled due to file change
+Found a Storybook config change in .storybook/preview.tsx
+A full build is required because this file cannot be linked to any specific stories.
+ℹ Read more at https://www.chromatic.com/docs/turbosnap#how-it-works

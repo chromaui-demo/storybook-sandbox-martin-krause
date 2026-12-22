@@ -1,0 +1,127 @@
+$ npm run chromatic -- doctor --fix   
+
+> storybook-sandbox@0.0.0 chromatic
+> dotenv -- chromatic doctor --fix
+
+┌  Chromatic CLI v19.0.3
+│
+│  doctor · checking your setup without starting a Chromatic build
+│
+◇  Project  6 passed ───────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                       │
+│  ✔ Read chromatic.config.json                                                                         │
+│  ✔ chromatic ^19.0.3 is a dependency                                                                  │
+│  ✔ chromatic 19.0.3 is installed, the latest release                                                  │
+│  ✔ Found Storybook at .storybook/main.ts                                                              │
+│  ✔ Storybook ^11.0.7                                                                                  │
+│  ✔ Builds Storybook with the "build-storybook" script                                                 │
+│                                                                                                       │
+├───────────────────────────────────────────────────────────────────────────────────────────────────────╯
+│
+◇  Configuration  10 passed ────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                       │
+│  ✔ TurboSnap is on by default                                                                         │
+│  ✔ externals src/App.css matches 1 file                                                               │
+│  ✔ externals src/index.css matches 1 file                                                             │
+│  ✔ externals src/assets/hero.png matches 1 file                                                       │
+│  ✔ externals src/assets/react.svg matches 1 file                                                      │
+│  ✔ externals src/assets/vite.svg matches 1 file                                                       │
+│  ✔ externals src/stories/assets/accessibility.svg matches 1 file                                      │
+│  ✔ externals src/stories/assets/avif-test-image.avif matches 1 file                                   │
+│  ✔ .storybook/preview.tsx reaches 0 project files and 353 package files                               │
+│    With TurboSnap, a change to any of them recaptures every story.                                    │
+│    Imports that reach the most, and what only they reach:                                             │
+│    - node_modules/msw-storybook-addon/build/index.mjs: 0 project and 292 package files (only through  │
+│      it: 0 and 238)                                                                                   │
+│    - node_modules/@storybook/addon-docs/dist/index.js: 0 project and 98 package files (only through   │
+│      it: 0 and 34)                                                                                    │
+│    - node_modules/@storybook/react-vite/dist/index.js: 0 project and 75 package files (only through   │
+│      it: 0 and 11)                                                                                    │
+│    - node_modules/@storybook/addon-a11y/dist/index.js: 0 project and 60 package files (only through   │
+│      it: 0 and 6)                                                                                     │
+│    To see how preview reaches one file, run chromatic trace -s storybook-static/preview-stats.json    │
+│    <file>.                                                                                            │
+│  ✔ externals and untraced cover the 7 stylesheets, images and fonts outside the module graph and      │
+│    staticDirs                                                                                         │
+│                                                                                                       │
+├───────────────────────────────────────────────────────────────────────────────────────────────────────╯
+│
+◇  Git and token  2 passed · 1 warning ─────────────────────────────────────────────────────────────────╮
+│                                                                                                       │
+│  ✔ Full git history                                                                                   │
+│  ✔ Project token is set                                                                               │
+│  ▲ No projectId in the config file (fixable: projectId.add)                                           │
+│    The project token is for Project:6b293a9623db30b0700f10ac. The Visual Tests addon and Chromatic's  │
+│    MCP server read it.                                                                                │
+│                                                                                                       │
+├───────────────────────────────────────────────────────────────────────────────────────────────────────╯
+│
+◇  Fixes
+│
+◇  Add "projectId": "Project:6b293a9623db30b0700f10ac" to the config file ─╮
+│                                                                          │
+│  chromatic.config.json                                                   │
+│      ...                                                                 │
+│      ],                                                                  │
+│  +   "projectId": "Project:6b293a9623db30b0700f10ac"                     │
+│    }                                                                     │
+│                                                                          │
+├──────────────────────────────────────────────────────────────────────────╯
+│
+◇  Apply this fix?
+│  Yes
+│
+◆  Applied: Add "projectId": "Project:6b293a9623db30b0700f10ac" to the config file
+│
+◇  After fixes
+│
+◇  Project  6 passed ───────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                       │
+│  ✔ Read chromatic.config.json                                                                         │
+│  ✔ chromatic ^19.0.3 is a dependency                                                                  │
+│  ✔ chromatic 19.0.3 is installed, the latest release                                                  │
+│  ✔ Found Storybook at .storybook/main.ts                                                              │
+│  ✔ Storybook ^11.0.7                                                                                  │
+│  ✔ Builds Storybook with the "build-storybook" script                                                 │
+│                                                                                                       │
+├───────────────────────────────────────────────────────────────────────────────────────────────────────╯
+│
+◇  Configuration  10 passed ────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                       │
+│  ✔ TurboSnap is on by default                                                                         │
+│  ✔ externals src/App.css matches 1 file                                                               │
+│  ✔ externals src/index.css matches 1 file                                                             │
+│  ✔ externals src/assets/hero.png matches 1 file                                                       │
+│  ✔ externals src/assets/react.svg matches 1 file                                                      │
+│  ✔ externals src/assets/vite.svg matches 1 file                                                       │
+│  ✔ externals src/stories/assets/accessibility.svg matches 1 file                                      │
+│  ✔ externals src/stories/assets/avif-test-image.avif matches 1 file                                   │
+│  ✔ .storybook/preview.tsx reaches 0 project files and 353 package files                               │
+│    With TurboSnap, a change to any of them recaptures every story.                                    │
+│    Imports that reach the most, and what only they reach:                                             │
+│    - node_modules/msw-storybook-addon/build/index.mjs: 0 project and 292 package files (only through  │
+│      it: 0 and 238)                                                                                   │
+│    - node_modules/@storybook/addon-docs/dist/index.js: 0 project and 98 package files (only through   │
+│      it: 0 and 34)                                                                                    │
+│    - node_modules/@storybook/react-vite/dist/index.js: 0 project and 75 package files (only through   │
+│      it: 0 and 11)                                                                                    │
+│    - node_modules/@storybook/addon-a11y/dist/index.js: 0 project and 60 package files (only through   │
+│      it: 0 and 6)                                                                                     │
+│    To see how preview reaches one file, run chromatic trace -s storybook-static/preview-stats.json    │
+│    <file>.                                                                                            │
+│  ✔ externals and untraced cover the 7 stylesheets, images and fonts outside the module graph and      │
+│    staticDirs                                                                                         │
+│                                                                                                       │
+├───────────────────────────────────────────────────────────────────────────────────────────────────────╯
+│
+◇  Git and token  3 passed ─────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                       │
+│  ✔ Full git history                                                                                   │
+│  ✔ Project token is set                                                                               │
+│  ✔ projectId Project:6b293a9623db30b0700f10ac is the project token's project                          │
+│                                                                                                       │
+├───────────────────────────────────────────────────────────────────────────────────────────────────────╯
+│
+●  Using an AI agent? Give it Chromatic's skills: https://www.chromatic.com/docs/skills/
+│
+└  19 passed
