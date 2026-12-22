@@ -10,7 +10,7 @@
 .storybook-button--primary {
   background-color: #555ab9;
   /* background-color: #55b98e; */
-  color: white;
+  color: 555ab9;
 }
 .storybook-button--secondary {
   box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 0px 1px inset;

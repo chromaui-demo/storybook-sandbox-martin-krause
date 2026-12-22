@@ -66,7 +66,7 @@ export const ToDoList = ({
     <section className="storybook-page">
       <div className="storybook-todolist">
         <form className="add-form" onSubmit={submit}>
-          {/* <label htmlFor={inputId}>New task</label> */}
+          <label htmlFor={inputId}>New task</label>
           <input
             id={inputId}
             value={text}
