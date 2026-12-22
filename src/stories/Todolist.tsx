@@ -97,7 +97,7 @@ export const ToDoList = ({
           </ul>
         ) : (
           <div className="empty">
-            <h2>Nothing to do! Add a task above.</h2>
+            <h2>All done! Add a task above.</h2>
           </div>
         )}
       </div>
