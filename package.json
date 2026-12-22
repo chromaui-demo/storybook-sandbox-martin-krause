@@ -9,7 +9,8 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "chromatic": "dotenv -- chromatic"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -31,6 +32,8 @@
     "@vitejs/plugin-react": "^6.3.1",
     "@vitest/browser-playwright": "latest",
     "@vitest/coverage-v8": "latest",
+    "chromatic": "^19.0.3",
+    "dotenv-cli": "^11.1.0",
     "msw": "^2.15.0",
     "msw-storybook-addon": "^3.0.4",
     "oxlint": "^1.97.0",

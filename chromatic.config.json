@@ -1,0 +1,13 @@
+{
+  "$schema": "https://www.chromatic.com/config-file.schema.json",
+  "externals": [
+    "src/App.css",
+    "src/index.css",
+    "src/assets/hero.png",
+    "src/assets/react.svg",
+    "src/assets/vite.svg",
+    "src/stories/assets/accessibility.svg",
+    "src/stories/assets/avif-test-image.avif"
+  ],
+  "projectId": "Project:6b293a9623db30b0700f10ac"
+}

@@ -25,3 +25,16 @@ dist-ssr
 
 *storybook.log
 storybook-static
+
+# Chromatic CLI output
+chromatic-diagnostics.json
+chromatic-build-*.xml
+
+# Test output
+coverage
+__screenshots__
+
+# Secrets
+.env
+.env.*
+!.env.example
