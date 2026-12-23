@@ -65,7 +65,7 @@ export const InteractiveCompletingATask = meta.story({
     await expect(
       canvas.queryByRole("button", { name: "Completed" }),
     ).not.toBeInTheDocument();
-    await expect(canvas.getByTestId("item-1")).toHaveClass("completed");
+    await expect(canvas.getByTestId("item-1")).toHaveClass("done");
     await expect(args.onCompleted).toHaveBeenCalledWith("1");
   },
 });
